@@ -88,7 +88,7 @@ const SideBar = () => {
               </div>
               <div className="flex-1 min-w-0">
                 <p className="text-sm font-medium text-white truncate">Iman</p>
-                <p className="text-xs text-gray-400 truncate">h.iman200622@gmail.com</p>
+                <p className="text-xs text-gray-400 truncate">admin@example.com</p>
               </div>
             </div>
           )}
